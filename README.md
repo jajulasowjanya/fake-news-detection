@@ -273,11 +273,11 @@ This project is licensed under the MIT License.
 
 # 👨‍💻 Author
 
-**Abhay Mishra**
+**jajula sowjanya**
 
 GitHub
 
-https://github.com/27abhaymishra
+https://github.com/jajulasowjanya
 
 If you found this project useful, don't forget to ⭐ this repository.
 
